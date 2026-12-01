@@ -1,0 +1,502 @@
+:root {
+    --vermelho: #c5192d;
+    --vermelho-escuro: #8f1220;
+    --vermelho-claro: #fbe9eb;
+    --fundo: #fdf6f6;
+    --texto: #2d2d2d;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--texto);
+    background-color: var(--fundo);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header {
+    background: linear-gradient(
+        135deg,
+        var(--vermelho),
+        var(--vermelho-escuro)
+    );
+    color: var(--branco);
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 6px solid var(--vermelho-escuro);
+}
+
+header h1 {
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav li {
+    margin: 0;
+    padding: 0;
+}
+
+nav li::before {
+    content: none;
+}
+
+nav a {
+    display: inline-block;
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 9px 22px;
+    border: 2px solid var(--branco);
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--branco);
+    color: var(--vermelho);
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px 30px;
+}
+
+section {
+    padding: 35px 0;
+    border-bottom: 2px solid var(--vermelho-claro);
+}
+
+main section:first-child {
+    background: linear-gradient(
+        135deg,
+        var(--vermelho),
+        var(--vermelho-escuro)
+    );
+    color: var(--branco);
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 12px;
+    border-bottom: none;
+    margin-bottom: 10px;
+}
+
+main section:first-child h2 {
+    color: var(--branco);
+    margin-bottom: 20px;
+}
+
+main section:first-child img {
+    width: 220px;
+    margin: 15px auto 0;
+    background-color: var(--branco);
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    color: var(--vermelho);
+    font-size: 1.6rem;
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: var(--vermelho-escuro);
+    font-size: 1.2rem;
+    margin: 20px 0 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+section p:last-child {
+    margin-bottom: 0;
+}
+
+strong {
+    color: var(--vermelho-escuro);
+}
+
+main section:first-child strong {
+    color: var(--branco);
+}
+
+ul {
+    list-style: none;
+}
+
+section ul li {
+    background-color: var(--vermelho-claro);
+    padding: 12px 15px 12px 40px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+    position: relative;
+}
+
+section ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 14px;
+    top: 12px;
+    color: var(--vermelho);
+    font-weight: bold;
+}
+
+section ul li:last-child {
+    margin-bottom: 0;
+}
+
+.educadores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.educadores figure {
+    margin: 0;
+    text-align: center;
+    background-color: var(--vermelho-claro);
+    padding: 20px 10px;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.educadores figure:hover {
+    transform: translateY(-4px);
+}
+
+.educadores img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--vermelho);
+    margin: 0 auto 12px;
+}
+
+.educadores figcaption {
+    font-weight: bold;
+    color: var(--vermelho-escuro);
+}
+
+.alternar {
+    display: none;
+}
+
+.botao {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    background-color: var(--vermelho);
+    color: var(--branco);
+    padding: 10px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: var(--vermelho-escuro);
+}
+
+.conteudo {
+    display: none;
+    margin-top: 25px;
+}
+
+.alternar:checked ~ .conteudo {
+    display: block;
+}
+
+.conteudo h2:not(:first-child) {
+    margin-top: 30px;
+}
+
+blockquote {
+    background-color: var(--vermelho-claro);
+    border-left: 5px solid var(--vermelho);
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+    font-style: italic;
+    color: var(--vermelho-escuro);
+}
+
+blockquote:last-child {
+    margin-bottom: 0;
+}
+
+footer {
+    background-color: var(--vermelho-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+.rodape-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px 70px;
+    margin-bottom: 20px;
+}
+
+.rodape-links h4 {
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: var(--branco);
+}
+
+footer a:hover {
+    text-decoration: none;
+}
+
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.redes-sociais a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--branco);
+    color: var(--vermelho-escuro);
+    font-size: 20px;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+
+.redes-sociais a:hover {
+    transform: translateY(-4px);
+}
+
+.voltar-inicio {
+    display: inline-block;
+    border: 2px solid var(--branco);
+    border-radius: 30px;
+    padding: 9px 22px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer .voltar-inicio:hover {
+    background-color: var(--branco);
+    color: var(--vermelho);
+}
+
+.fontes a {
+    color: var(--vermelho-escuro);
+    overflow-wrap: anywhere;
+}
+
+main .destaque-freire {
+    background: linear-gradient(135deg, var(--vermelho), var(--vermelho-escuro));
+    color: var(--branco);
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 12px;
+    border-bottom: none;
+    margin: 20px 0 10px;
+}
+
+.destaque-freire p {
+    font-size: 1.3rem;
+}
+
+main .agradecimentos {
+    background: linear-gradient(135deg, var(--vermelho), var(--vermelho-escuro));
+    color: var(--branco);
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 12px;
+    border-bottom: none;
+    margin: 20px 0 10px;
+}
+
+.agradecimentos h2 {
+    color: var(--branco);
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav a {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+
+    main {
+        padding: 20px 15px;
+    }
+
+    section {
+        padding: 25px 0;
+    }
+
+    h2 {
+        font-size: 1.35rem;
+    }
+
+    main section:first-child img {
+        width: 180px;
+    }
+
+    body {
+        font-size: 15px;
+    }
+}
+
+/* Ajustes de responsividade */
+
+body {
+    overflow-wrap: break-word;
+}
+
+/* Telas pequenas (celulares) */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: clamp(1.35rem, 7vw, 1.7rem);
+        line-height: 1.35;
+    }
+
+    nav ul {
+        gap: 6px;
+    }
+
+    nav a {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    main .destaque-freire,
+    main .agradecimentos,
+    main section:first-child {
+        padding: 28px 18px;
+    }
+
+    .destaque-freire p {
+        font-size: 1.1rem;
+    }
+
+    blockquote {
+        padding: 12px 14px;
+    }
+
+    section ul li {
+        padding-right: 12px;
+    }
+
+    .redes-sociais {
+        gap: 8px;
+    }
+
+    .redes-sociais a {
+        width: 36px;
+        height: 36px;
+        font-size: 17px;
+    }
+}
+
+/* Celulares muito pequenos */
+@media (max-width: 340px) {
+
+    main {
+        padding: 16px 10px;
+    }
+
+    .redes-sociais {
+        gap: 12px;
+    }
+}
+
+/* Celular deitado */
+@media (max-height: 500px) and (orientation: landscape) {
+
+    header {
+        padding: 18px 15px;
+    }
+
+    header h1 {
+        margin-bottom: 12px;
+    }
+
+    nav a {
+        padding: 5px 12px;
+        font-size: 13px;
+    }
+}
+
+/* Telas muito grandes */
+@media (min-width: 1600px) {
+
+    body {
+        font-size: 18px;
+    }
+
+    main {
+        max-width: 1300px;
+    }
+
+    nav ul {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}

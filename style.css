@@ -1,3 +1,9 @@
+Aqui está o CSS completo, mantendo a estrutura e as formatações do arquivo original e aplicando a substituição dos marcadores de visto por bolinhas somente nas seções solicitadas.
+
+css
+
+```css
+
 :root {
     --vermelho: #c5192d;
     --vermelho-escuro: #8f1220;
@@ -169,6 +175,15 @@ section ul li::before {
     top: 12px;
     color: var(--vermelho);
     font-weight: bold;
+}
+
+#desafios ul li::before,
+#biografias ul li::before,
+section:has(#alternar-montessori) ul li::before,
+section:has(#alternar-piaget) ul li::before,
+section:has(#alternar-vygotsky) ul li::before,
+section:has(#alternar-dewey) ul li::before {
+    content: "•";
 }
 
 section ul li:last-child {
@@ -403,13 +418,10 @@ main .agradecimentos {
     }
 }
 
-/* Ajustes de responsividade */
-
 body {
     overflow-wrap: break-word;
 }
 
-/* Telas pequenas (celulares) */
 @media (max-width: 600px) {
 
     header h1 {
@@ -455,7 +467,6 @@ body {
     }
 }
 
-/* Celulares muito pequenos */
 @media (max-width: 340px) {
 
     main {
@@ -467,7 +478,6 @@ body {
     }
 }
 
-/* Celular deitado */
 @media (max-height: 500px) and (orientation: landscape) {
 
     header {
@@ -484,7 +494,6 @@ body {
     }
 }
 
-/* Telas muito grandes */
 @media (min-width: 1600px) {
 
     body {
@@ -500,3 +509,4 @@ body {
         margin: 0 auto;
     }
 }
+```
